@@ -14,7 +14,7 @@ Unleash your imagination, transform voices with RVC and So-VITS-SVC, and bring t
 
 ---
 
-### 🚀 Featured projects
+### 🚀 Featured projects（ongoing)
 
 | Project | What it does |
 | --- | --- |
