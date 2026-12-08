@@ -25,8 +25,7 @@
 <p>◆ <a href="boards/art.md">Art &amp; pixels</a></p>
 <p>◆ <a href="boards/retro.md">The old web</a></p>
 <hr />
-<p><sub>Leave a little message.<br />Make a little music.<br />Stay a little longer ☆</sub></p>
-<a href="https://discord.gg/RKdpbzUE3"><img src="assets/moonroom/button-community.svg" width="152" alt="Say hello — join the Project Uta Discord community" /></a>
+<a href="https://tenor.com/ja/view/luka-megurine-luka-vocaloid-megurine-cute-gif-13884761248584177991"><img src="assets/moonroom/luka-megurine.gif" width="190" alt="Megurine Luka dancing — animated pixel art, via Tenor" /></a>
 </td>
 <td width="650" valign="top">
 <img src="assets/moonroom/room.svg" width="650" alt="An original moonlit pixel-art room with a cat, a cup of tea, a blinking terminal, and a view of the city" />
