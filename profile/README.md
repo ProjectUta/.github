@@ -102,7 +102,7 @@ Explore [RVC](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-We
 
 <a name="community"></a>
 
-## ◆ Join us! / ごあいさつ
+## ◆ Join us! / 誰でも大歓迎！
 
 Explore our projects, report an issue, or contribute a pull request. Check each project's contribution guide to get started.
 
@@ -118,4 +118,4 @@ Join our Discord community to try beta releases, share your ideas, and help us b
 
 <p align="center"><img src="../assets/moonroom/stars.gif" width="480" height="22" alt="Twinkling pixel stars" /></p>
 
-<p align="center"><sub>☽ Project Uta ☾  <a href="#welcome">back to the top</a></sub></p>
+<p align="center"><sub>♪ Project Uta ☾  <a href="#welcome">back to the top</a></sub></p>
