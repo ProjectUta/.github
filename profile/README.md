@@ -17,7 +17,7 @@
 <table>
 <tr>
 <td width="190" valign="top">
-<h3>☽ THE MENU ☾</h3>
+<h3>♪ THE MENU ☾</h3>
 <p>◆ <a href="https://utaisynthesizer.net/">Our website</a></p>
 <p>◆ <a href="https://github.com/ProjectUta">Our repositories</a></p>
 <p>◆ <a href="../boards/lounge.md">The lounge / ひろば</a></p>
