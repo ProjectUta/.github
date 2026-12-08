@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="assets/moonroom/banner.svg" width="1000" alt="Project Uta — an aqua floral banner with floating musical notes, stars, and musical staves" />
+  <img src="assets/moonroom/banner.svg" width="1000" alt="Project Uta — a forest-green and mint pixel-art banner with our musical-note emblem. 十数分の歌声から、あなただけの歌姫を。" />
 </p>
 
 <p align="center">
