@@ -46,6 +46,27 @@
 <a name="miku"></a>
 
 <div align="center">
+<p><sup>✧･ﾟ:*</sup>　<strong>🌍 𝐈𝐒 𝐌𝐈𝐍𝐄</strong>　<sub>°❀⋆𝕄𝕚𝕜𝕦⋆❀°</sub>　<sup>♪ ♡ ♫</sup></p>
+<table align="center">
+<tr>
+<td width="96" align="center" valign="top">
+<p><sub>✧･ﾟ: *✧･ﾟ:*</sub></p>
+<p><strong>初音ミク</strong></p>
+<p><sub>🥬 🎤</sub></p>
+<br /><br />
+<p><sub>°❀⋆𝕄𝕚𝕜𝕦⋆❀°</sub></p>
+<p>♡</p>
+<br /><br />
+<p><sub>(„°ロ°)!!🥬</sub></p>
+<br /><br />
+<p>🎧</p>
+<p><sub>𝓜𝒾𝓴𝐮</sub></p>
+<br /><br />
+<p><sub>♪ ⋆｡ﾟ♬</sub></p>
+<p>💙</p>
+</td>
+<td align="center" valign="middle">
+<div align="center">
 <pre><code>⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣀⣠⣤⣤⣤⣀⣀⡀⠀⠀⠀⣀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⢄⢀⠀⡀⣠⣴⣾⣿⠿⠟⠛⠛⠛⠿⠿⠿⠽⠿⠿⠿⠿⠿⢶⣦⣄⡀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
 ⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⢀⣴⡿⡵⣯⣾⣿⣿⠟⠉⢀⣤⠶⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠈⠙⠿⣷⣄⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀
@@ -79,6 +100,26 @@
 ⣾⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⡿⠋⢠⢰⣿⠁⠀⠀⠀⠀⠀⠀⠀⠀⡇⠀⠀⠀⡇⠀⢠⣀⣀⣀⣀⣦⠀⢹⣧⠀⠈⠻⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣮⠀⠀⠀
 ⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠏⠀⠀⠘⣿⠏⠀⠀⠀⠀⠀⠀⠀⠀⠀⡇⠀⠀⠀⡇⠀⠀⠉⠉⠉⠉⠁⠀⠀⢿⣶⠀⠀⠈⠻⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠀⠀
 ⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠟⠁⠀⠀⠀⢰⡟⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠁⠀⠀⠀⢸⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⣿⠀⠀⠀⠀⠈⢿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⣿⠀⠀</code></pre>
+</div>
+</td>
+<td width="96" align="center" valign="top">
+<p>💙</p>
+<br /><br />
+<p><sub>𝐇𝐚𝐭𝐬𝐮𝐧𝐞</sub><br /><strong>𝓜𝒾𝓴𝐮</strong></p>
+<br /><br />
+<p><sub>🎤 🥬</sub></p>
+<p><sub>(°ロ°)っ🥬</sub></p>
+<br /><br />
+<p>♫</p>
+<p><sub>39! みく!</sub></p>
+<br /><br />
+<p><sub>✩°｡⋆⸜ 🎧</sub></p>
+<br />
+<p><sub>♡(˶ᵔ ᵕ ᵔ˶)♡</sub></p>
+</td>
+</tr>
+</table>
+<p><sub>🥬 ⋆｡°✩</sub>　<strong>𝐇𝐚𝐭𝐬𝐮𝐧𝐞 𝓜𝒾𝓴𝐮</strong>　<sup>🎤🎧🌐💙</sup>　<sub>✧ 初音ミク ✧</sub></p>
 </div>
 
 <p align="right"><sub><a href="../assets/moonroom/miku-braille.txt">Copy the text art</a></sub></p>
