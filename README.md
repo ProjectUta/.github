@@ -60,7 +60,7 @@ Pick a door. Each board opens its own thread index, then a topic page.
 
 <a name="projects"></a>
 
-## ◆ Featured projects / 作品置き場
+## ◆ Featured projects (ongoing) / 作品置き場
 
 <details open>
 <summary><strong>[ No.0001 ] UtaiSynthesizer — notes and lyrics into singing</strong></summary>
