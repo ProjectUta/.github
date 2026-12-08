@@ -26,7 +26,7 @@
 <p>◆ <a href="../boards/retro.md">The old web</a></p>
 <hr />
 <p><sub>Leave a little message.<br />Make a little music.<br />Stay a little longer ☆</sub></p>
-<a href="https://discord.gg/RKdpbzUE3"><img src="../assets/moonroom/button-community.svg" width="152" alt="Say hello — join the Project Uta Discord community" /></a>
+<p>♪ <a href="#shimakaze">Shimakaze / 島風 — text art</a></p>
 </td>
 <td width="650" valign="top">
 <img src="../assets/moonroom/room.svg" width="650" alt="An original moonlit pixel-art room with a cat, a cup of tea, a blinking terminal, and a view of the city" />
@@ -42,6 +42,52 @@
 </td>
 </tr>
 </table>
+
+<a name="shimakaze"></a>
+
+### ♪ Shimakaze / 島風
+
+```text
+／////////////＞
+            ／///////////       //////￣￣￣￣
+           ⌒＜////////イ///∧     //////  ｀ ､   |......|     /
+                   ＼///∧_,ィ////＜      ＼ |......|    /.....
+                      フ/────── ､    ＼|......|   /........
+                     ／    ||      ＼    ｀i[   /＼/
+                    //  i| ‘． ハ       ＼   V_＿/   [
+                   ／/   i|  、 ハ_LL__   ハ＞ ト､ ]  イ..
+                   /|  i|トLL、 `（ ＞_,i ＼‘,   .Vi..］ ､ |)..
+                   | | .|爪い ＼  ｵﾃ芹ﾘ / i|へ＞ Vi... └─┘
+                   |ト、| ﾊﾟﾃﾐ |＞ ＞= // i|/..  V=====
+                   丶 `ｉ ハﾞ”,   ==//  i||::   V...........＜
+                     ｌ./|.∧= っ  /  / i||::    V.........／
+                     /イ｜| ≧s。イ//入!|:: ‘， .V..........
+                    // |/ --{{==「/ ：＞ﾞ´   ﾞ ､  V_＿...
+            _＿      （   //i/__x<;＞ﾞ´       V ト､ ┌...
+          ／   ＼   ノ-=ミト、  `=≠／＞ﾞ´` ､  |][|      ＼L_＼───
+         ／      ＼ |..─..､ヽ::| ....／      |][|  .‐rー＜  / ハ L_ヾ.....
+       ／      _＿, -‐!..........ﾊﾞ=〉     ＿_〒代ハ ｛    ／ト､ ト､＼ハ..
+     ／           V-- ￣ `ｿ、ド ///|||≠´ || ||//| ハ  // ‘， ＼｀､、i..
+   .//    / / | V ,, ──ハ ノ=x い从=─トo|| V//ノ ヽ/ト､ ‘， ｀ ､ ｀ ､
+   .:|.[ノノノ､イ─┐}. V::::::::::::::::::ハ===/  ＼0   ト､/  ////...ト､ ＼ ＼|/リ..
+   .:|.| ,イ........../Ａ! V=;; ＿＿_/   /    ` ､  ○ | ＼  イ//..| ｀ ､ _レイヽ
+   .:|..........／LI〉.!  V  ＿＿}   /      `: ､い､L ､「ト─|//.....| | ‘，L ＼
+   .:|....|＞/〉//...|  V／────＜_＿＿＿   V= ＼_下＜「〈./|...／//ハ| ‘，! ...
+   .:|........../Y//|.....|  ///＞────|      ‘， ::::|__Y｀〕_＿|// / | |......
+   .:|i......./////=＜=!  V========|       .::::≦ニニフ..// //| |ニニ
+   .:|......i/...../........../|  V二＞==-｛         V===’, -L_||  i  |  、
+  .[ | | _＿/....../{::=ハ   ヽ-「ニニニ|         V===’/::/  ”フ､ ニ|ニ |
+  .[ | | _＿V／￣｀ﾊｯ    Vニニニ∧        /∧===〉- /  」 r_ナー、 丶
+          /:ハ     Vニニニハ        /::::`／===
+          {:::::::=＞x。]ニニニニフ       フ::::::＼＞─     ＿_  --´
+           ヽ-イ:::::=]ニニニニハ＿ィ^   ／＼______／
+                 丶ニニニハ////≦|......〈.......／
+                  Vニニニ∧////〉
+                  Vニニニ∧///
+                  Vニニニ]
+```
+
+<p align="right"><sub><a href="../assets/moonroom/shimakaze.txt">Copy the original text</a> · <a href="#boards">Continue to the boards</a></sub></p>
 
 <a name="boards"></a>
 
