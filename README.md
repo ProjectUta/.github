@@ -46,24 +46,31 @@
 <a name="miku"></a>
 
 <div align="center">
-<p><sup>✧･ﾟ:*</sup>　<strong>🌍 𝐈𝐒 𝐌𝐈𝐍𝐄</strong>　<sub>°❀⋆𝕄𝕚𝕜𝕦⋆❀°</sub>　<sup>♪ ♡ ♫</sup></p>
+<p align="left"><sup>うぽつ！　♪</sup>　　　　<strong>🌍 𝐈𝐒 𝐌𝐈𝐍𝐄</strong>　　<sub>°❀⋆𝕄𝕚𝕜𝕦⋆❀°</sub></p>
+<p align="right"><sub>おかえり～</sub>　　　<strong>みっくみく！</strong>　<sup>♡ ♫　88888</sup></p>
 <table align="center">
 <tr>
 <td width="96" align="center" valign="top">
-<p><sub>✧･ﾟ: *✧･ﾟ:*</sub></p>
-<p><strong>初音ミク</strong></p>
-<p><sub>🥬 🎤</sub></p>
+<p align="left"><sub>うぽつ！</sub></p>
+<p align="right"><sup>♪ ♡ ♫</sup></p>
 <br /><br />
-<p><sub>°❀⋆𝕄𝕚𝕜𝕦⋆❀°</sub></p>
-<p>♡</p>
+<p align="right"><strong>初音ミク</strong></p>
+<br />
+<p align="left">🥬</p>
+<p align="right"><sub>°❀⋆𝕄𝕚𝕜𝕦⋆❀°</sub></p>
+<br /><br /><br />
+<p align="left"><strong>39!</strong></p>
+<p align="right"><sup>せーのっ♪</sup></p>
+<br />
+<p align="left"><sub>(„°ロ°)!!🥬</sub></p>
 <br /><br />
-<p><sub>(„°ロ°)!!🥬</sub></p>
-<br /><br />
-<p>🎧</p>
-<p><sub>𝓜𝒾𝓴𝐮</sub></p>
-<br /><br />
-<p><sub>♪ ⋆｡ﾟ♬</sub></p>
-<p>💙</p>
+<p align="right">🎧</p>
+<p align="left"><sup>みっくみく</sup></p>
+<p align="right"><strong>𝓜𝒾𝓴𝐮</strong></p>
+<br /><br /><br />
+<p align="left"><sub>888888</sub></p>
+<p align="right">💙</p>
+<p align="left"><sup>✧･ﾟ:*</sup></p>
 </td>
 <td align="center" valign="middle">
 <div align="center">
@@ -103,23 +110,30 @@
 </div>
 </td>
 <td width="96" align="center" valign="top">
-<p>💙</p>
-<br /><br />
-<p><sub>𝐇𝐚𝐭𝐬𝐮𝐧𝐞</sub><br /><strong>𝓜𝒾𝓴𝐮</strong></p>
-<br /><br />
-<p><sub>🎤 🥬</sub></p>
-<p><sub>(°ロ°)っ🥬</sub></p>
-<br /><br />
-<p>♫</p>
-<p><sub>39! みく!</sub></p>
-<br /><br />
-<p><sub>✩°｡⋆⸜ 🎧</sub></p>
 <br />
-<p><sub>♡(˶ᵔ ᵕ ᵔ˶)♡</sub></p>
+<p align="right"><strong>おかえり！</strong></p>
+<br /><br /><br />
+<p align="left"><sub>𝐇𝐚𝐭𝐬𝐮𝐧𝐞</sub></p>
+<p align="right"><strong>𝓜𝒾𝓴𝐮</strong></p>
+<p align="left"><sup>🎤 🥬</sup></p>
+<br />
+<p align="right"><sub>ただいま</sub></p>
+<br /><br />
+<p align="left"><sub>(°ロ°)っ🥬</sub></p>
+<p align="right">♫</p>
+<br /><br /><br />
+<p align="left"><strong>みく！</strong></p>
+<p align="right"><sup>✩°｡⋆⸜ 🎧</sup></p>
+<br />
+<p align="left"><sub>ありがとう</sub></p>
+<br /><br />
+<p align="right"><sub>♡(˶ᵔ ᵕ ᵔ˶)♡</sub></p>
+<p align="left"><sup>ららら～ ♪</sup></p>
 </td>
 </tr>
 </table>
-<p><sub>🥬 ⋆｡°✩</sub>　<strong>𝐇𝐚𝐭𝐬𝐮𝐧𝐞 𝓜𝒾𝓴𝐮</strong>　<sup>🎤🎧🌐💙</sup>　<sub>✧ 初音ミク ✧</sub></p>
+<p align="left"><sub>🥬 ⋆｡°✩　　ありがとう！</sub>　　　<strong>𝐇𝐚𝐭𝐬𝐮𝐧𝐞 𝓜𝒾𝓴𝐮</strong></p>
+<p align="right"><sup>🎤🎧🌐💙</sup>　　　　<sub>✧ 初音ミク ✧</sub>　<strong>8888888</strong></p>
 </div>
 
 <p align="right"><sub><a href="assets/moonroom/miku-braille.txt">Copy the text art</a></sub></p>
