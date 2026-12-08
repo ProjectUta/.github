@@ -1,6 +1,6 @@
 [Home](../../README.md) / [/dev/](../dev.md) / **No.0003**
 
-# The voice-tools thread
+# Voice Synthesizer thread
 
 **Project Uta · Topic No.0003**
 
