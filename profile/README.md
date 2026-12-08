@@ -89,7 +89,7 @@ Explore [RVC](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-We
 
 <a name="toolbox"></a>
 
-## ◆ Languages & tools / 道具箱
+## ◆ Languages & tools / 玉手箱
 
 <p>
   <img alt="HTML" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
@@ -102,7 +102,7 @@ Explore [RVC](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-We
 
 <a name="community"></a>
 
-## ◆ Leave a little message / ごあいさつ
+## ◆ Join us! / ごあいさつ
 
 Explore our projects, report an issue, or contribute a pull request. Check each project's contribution guide to get started.
 
@@ -118,4 +118,4 @@ Join our Discord community to try beta releases, share your ideas, and help us b
 
 <p align="center"><img src="../assets/moonroom/stars.gif" width="480" height="22" alt="Twinkling pixel stars" /></p>
 
-<p align="center"><sub>☽ Project Uta ☾ · handmade web, shared dreams · <a href="#welcome">back to the top</a></sub></p>
+<p align="center"><sub>☽ Project Uta ☾  <a href="#welcome">back to the top</a></sub></p>
