@@ -36,7 +36,7 @@
 <p><sub>A little corner for curious developers, voice creators, and late-night ideas.</sub></p>
 <details>
 <summary>☾ 部屋に入って、どうぞ.</summary>
-<img src="../assets/moonroom/room-still.svg" width="650" alt="A still version of the moonlit room illustration" />
+<!-- <img src="../assets/moonroom/room-still.svg" width="650" alt="A still version of the moonlit room illustration" /> -->
 </details>
 </td>
 </tr>
