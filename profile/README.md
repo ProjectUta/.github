@@ -12,12 +12,12 @@
 
 <p align="center"><img src="../assets/moonroom/stars.gif" width="480" height="22" alt="A little line of twinkling pixel stars" /></p>
 
-<a name="welcome">☾ 部屋に入って、どうぞ.</a>
+<a name="welcome"></a>
 
 <table>
 <tr>
 <td width="190" valign="top">
-<h3>♪ THE MENU ☾</h3>
+<h3>♪部屋に入って、どうぞ.☾</h3>
 <p>◆ <a href="https://utaisynthesizer.net/">Our website</a></p>
 <p>◆ <a href="https://github.com/ProjectUta">Our repositories</a></p>
 <p>◆ <a href="../boards/lounge.md">The lounge / ひろば</a></p>
