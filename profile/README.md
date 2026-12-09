@@ -88,9 +88,6 @@
 　　　　　　　　　　⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀⠀           ⇄     ◁◁     ❚❚     ▷▷     ↻</code></pre>
 </div>
 
-<p align="right"><sub><a href="../assets/moonroom/miku-braille.txt">Copy the text art</a></sub></p>
-
-
 <a name="boards"></a>
 
 ## ◆ Bulletin boards / 掲示板
