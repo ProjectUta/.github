@@ -34,6 +34,7 @@
 <p>We develop open-source voice synthesis engines and voice conversion tools. With the power of deep learning, we turn notes and lyrics into the singing of your dreams.</p>
 <p>Unleash your imagination, transform voices with RVC and So-VITS-SVC, and bring the vocals in your favorite music into the spotlight.</p>
 <p><sub>A little corner for curious developers, voice creators, and late-night ideas.</sub></p>
+<p>☾ 部屋に入って、どうぞ.</p>
 <!-- <details>
 <summary>☾ 部屋に入って、どうぞ.</summary>
 <img src="../assets/moonroom/room-still.svg" width="650" alt="A still version of the moonlit room illustration" />
