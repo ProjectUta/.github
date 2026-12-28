@@ -135,7 +135,7 @@ Explore [RVC](https://github.com/RVC-Project/Retrieval-based-Voice-Conversion-We
 
 <a name="toolbox"></a>
 
-## ◆ Languages & tools / 玉手箱
+## ◆ Languages & tools / プログラミング言語　＆　ツール
 
 <p>
   <img alt="HTML" width="36" src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/html5/html5-original.svg" />
