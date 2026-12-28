@@ -4,7 +4,7 @@
 
 Introductions, community information, and a little place to start.
 
-[ /lounge/ ](lounge.md) · [ /dev/ ](dev.md) · [ /art/ ](art.md) · [ /retro/ ](retro.md)
+[ /lounge/ ](lounge.md) · [ /dev/ ](dev.md) · [ /art/ ](art.md) · [ Join us! ](retro.md)
 
 <img src="../assets/moonroom/stars.gif" width="480" height="22" alt="Pixel-star divider" />
 

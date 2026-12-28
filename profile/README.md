@@ -23,7 +23,7 @@
 <p>◆ <a href="../boards/lounge.md">The lounge / ひろば</a></p>
 <p>◆ <a href="../boards/dev.md">Code &amp; creations</a></p>
 <p>◆ <a href="../boards/art.md">Art &amp; pixels</a></p>
-<p>◆ <a href="../boards/retro.md">The old web</a></p>
+<p>◆ <a href="../boards/retro.md">Join us!</a></p>
 <hr />
 <a href="https://tenor.com/ja/view/luka-megurine-luka-vocaloid-megurine-cute-gif-13884761248584177991"><img src="../assets/moonroom/luka-megurine.gif" width="190" alt="Megurine Luka dancing — animated pixel art, via Tenor" /></a>
 </td>
@@ -93,14 +93,14 @@
 
 ## ◆ Bulletin boards / 掲示板
 
-Pick a door. Each board opens its own thread index, then a topic page.
+Pick a door to explore the threads or find out how to join us.
 
 | Board | A place for… | Open the door |
 | :--- | :--- | :--- |
 | **/lounge/** · ひろば | Introductions, community information, and getting involved. | **[Enter the lounge](../boards/lounge.md)** |
 | **/dev/** · ものづくり | Voice tools, project workspaces, and the tools we build with. | **[Code & creations](../boards/dev.md)** |
 | **/art/** · おえかき | Pixel artwork, GIFs, and our little web room. | **[Art & pixels](../boards/art.md)** |
-| **/retro/** · なつかしい | Handmade websites and the old-web design notebook. | **[The old web](../boards/retro.md)** |
+| **/join/** · 誰でも大歓迎！ | Join our Discord, try beta releases, and contribute to Project Uta. | **[Join us!](../boards/retro.md)** |
 
 > These boards are linked Markdown pages. For actual conversations, come to [our Discord community](https://discord.gg/RKdpbzUE3).
 

@@ -1,18 +1,21 @@
-[Home](../README.md) / **/retro/**
+# Join us!
 
-# ◆ /retro/ — The old web / なつかしい
+**誰でも大歓迎！**
 
-Personal homepages, little web buttons, and a slower corner of the internet.
+[Home](../README.md) · [ /lounge/ ](lounge.md) · [ /dev/ ](dev.md) · [ /art/ ](art.md)
 
-[ /lounge/ ](lounge.md) · [ /dev/ ](dev.md) · [ /art/ ](art.md) · [ /retro/ ](retro.md)
+Explore our projects, report an issue, or contribute a pull request. Check each project's contribution guide to get started.
 
-<img src="../assets/moonroom/stars.gif" width="480" height="22" alt="Pixel-star divider" />
+Join our Discord community to try beta releases, share your ideas, and help us build your dream voice synthesiser together!
 
-| No. | Thread | |
-| :--- | :--- | :--- |
-| 0007 | **[The handmade-web notebook](threads/handmade-web.md)** | Read topic |
-| 0008 | **[Our little link collection](threads/links.md)** | Read topic |
+**[Join the conversation on Discord](https://discord.gg/RKdpbzUE3)** · **[Read the welcome thread](threads/welcome.md)** · **[How to contribute](threads/contributing.md)**
 
-> This is a Markdown board index. To leave a message, [join our Discord](https://discord.gg/RKdpbzUE3), or use the relevant project's issue tracker for a reproducible bug.
+<p align="center">
+  <a href="https://utaisynthesizer.net/"><img src="../assets/moonroom/button-uta.svg" width="132" alt="Project Uta — visit our website" /></a>
+  <a href="https://github.com/ProjectUta"><img src="../assets/moonroom/button-source.svg" width="132" alt="Open source — browse our repositories" /></a>
+  <a href="https://discord.gg/RKdpbzUE3"><img src="../assets/moonroom/button-community.svg" width="132" alt="Say hello — join our community" /></a>
+</p>
+
+<p align="center"><img src="../assets/moonroom/stars.gif" width="480" height="22" alt="Twinkling pixel stars" /></p>
 
 **[Back to the home page](../README.md)**

@@ -1,4 +1,4 @@
-[Home](../../README.md) / [/retro/](../retro.md) / **No.0007**
+[Home](../../README.md) / [Boards](../../README.md#boards) / **No.0007**
 
 # The handmade-web notebook
 
@@ -27,6 +27,6 @@ GitHub supplies the surrounding page, background, typography, and theme. Full we
 
 ---
 
-**[Reply in our Discord community](https://discord.gg/RKdpbzUE3)** · **[Back to /retro/](../retro.md)** · **[Home](../../README.md)**
+**[Reply in our Discord community](https://discord.gg/RKdpbzUE3)** · **[Back to the boards](../../README.md#boards)** · **[Home](../../README.md)**
 
 <sub>This thread is a curated Markdown topic. It does not collect anonymous replies.</sub>
