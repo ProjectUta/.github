@@ -34,11 +34,20 @@
 <p>We develop open-source voice synthesis engines and voice conversion tools. With the power of deep learning, we turn notes and lyrics into the singing of your dreams.</p>
 <p>Unleash your imagination, transform voices with RVC and So-VITS-SVC, and bring the vocals in your favorite music into the spotlight.</p>
 <p><sub>A little corner for curious developers, voice creators, and late-night ideas.</sub></p>
-<p>☾ 部屋に入って、どうぞ.</p>
-<!-- <details>
-<summary>☾ 部屋に入って、どうぞ.</summary>
-<img src="../assets/moonroom/room-still.svg" width="650" alt="A still version of the moonlit room illustration" />
-</details> -->
+<details>
+<summary><strong>お好み焼き好き必見</strong></summary>
+<p align="center">
+  <img src="../assets/moonroom/okonomiyaki-grill.gif" width="288" alt="鉄板の上で豚肉をのせたお好み焼きから湯気が立つ様子" />
+  <img src="../assets/moonroom/okonomiyaki-flip.gif" width="288" alt="ヘラを両側から差し込んでお好み焼きを持ち上げる様子" />
+</p>
+<p><strong>材料</strong>　だし、小麦粉、卵2個、お好みの具材、かつお節、たれ</p>
+<p><code>0:00</code>　だしで小麦粉を溶き、卵と刻んだ具材を混ぜる。熱した鉄板に生地を丸く広げて焼く。</p>
+<p><code>0:10</code>　ふちが固まり、表面がまだ半生のうちに、かつお節をふわっとのせる。</p>
+<p><code>0:13</code>　両側からヘラを差し込み、一気にひっくり返す。中心までしっかり火を通す。</p>
+<p><code>0:18〜0:20</code>　弱火にするか火を止めて、たれを塗ったらできあがり！</p>
+<p><sub>※ 時刻は映像の目安です。実際の焼き時間とは異なります。</sub></p>
+<p align="right"><sub>元のGIF　<a href="https://animefoodie.tumblr.com/post/114953270967">Anime Foodie</a>（ドット絵に加工）</sub></p>
+</details>
 </td>
 </tr>
 </table>
